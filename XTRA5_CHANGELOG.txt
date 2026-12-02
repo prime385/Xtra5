@@ -1,6 +1,12 @@
 Xtra5 changelog (newest first)
 
 ========================================
+Xtra5 1.48.4 (2026-12-02)
+Based on official Xtra aceb1ef
+
+Official Xtra changes
+- support reverse portrait orientation
+========================================
 Xtra5 1.48.3 (2026-11-29)
 Based on official Xtra 0804ce1
 
